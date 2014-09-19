@@ -16,4 +16,4 @@ XojoUnit is a framework that makes it easy for you to create your own unit tests
 
 XojoUnit Desktop has a window that displays the tests in your application, provides a way for you to run selected tests and displays test results. XojoUnit Web displays the results in a web page. XojoUnit Console displays results in a terminal or command prompt and also outputs a text file with the results.
 
-To use XojoUnit, first grab the project using the Zip download button or clone button on the right. Once you have the project, you can copy the XojoUnit folder from one of the example projects to your own projects.
+To use XojoUnit, first grab the project using the Zip download button or clone button on the [[front page | https://github.com/xojo/XojoUnit]]. Once you have the project, you can copy the XojoUnit folder from one of the example projects to your own projects.
