@@ -7,13 +7,13 @@ Unit Testing is a concept for testing discrete components of your application. U
 As an example, a unit test might be used to validate a calculation. Or it might be used to verify data retrieval from a database.
 
 # About XojoUnit
-XojoUnit is a framework that makes it easy for you to create your own unit tests. There versions are available:
+XojoUnit is a framework that makes it easy for you to create your own unit tests. These versions are available:
 * XojoUnit Desktop
 * XojoUnit Web
-* XojoUnit Console*
+* XojoUnit Console
+* XojoUnit iOS
 
-**Note**: *Web and Console versions are not yet available in GitHub, but are included with the examples that ship with Xojo.
 
-XojoUnit Desktop has a window that displays the tests in your application, provides a way for you to run selected tests and displays test results. XojoUnit Web displays the results in a web page. XojoUnit Console displays results in a terminal or command prompt and also outputs a text file with the results.
+XojoUnit Desktop has a window that displays the tests in your application, provides a way for you to run selected tests and displays test results. XojoUnit Web displays the results in a web page. XojoUnit Console displays results in a terminal or command prompt and also outputs a text file with the results. XojoUnit iOS run on iPad in landscape and displays results in a SplitView.
 
-To use XojoUnit, first grab the project using the Zip download button or clone button on the [[front page | https://github.com/xojo/XojoUnit]]. Once you have the project, you can copy the XojoUnit folder from one of the example projects to your own projects.
+To use XojoUnit, first grab the project using the Zip download button or clone button on the [[front page | https://github.com/xojo/XojoUnit]]. Once you have the project, open the version you want to use and copy its XojoUnit folder (from the Navigator) to your own project.
