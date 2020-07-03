@@ -1,4 +1,4 @@
-Welcome to the XojoUnit wiki!
+Welcome to the XojoUnit Wiki!
 
 XojoUnit is a unit testing framework for Xojo.
 
