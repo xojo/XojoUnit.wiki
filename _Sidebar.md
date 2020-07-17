@@ -2,4 +2,6 @@
 
 [[Using XojoUnit]]
 
+[[Assertions]]
+
 [[A XojoUnit Example]]
