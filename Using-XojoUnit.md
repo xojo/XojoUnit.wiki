@@ -21,8 +21,8 @@ There are convenience methods for gathering stats like `StartTestTimer`, `LogTes
 
 ### Testing Asynchronous Functions
 
-When you need to test some asynchronous method, e.g., a call to a web page, you can tell your test to "pause" using `AsyncAwait(seconds)`. Intercept the conclusion of the method and call `AsyncComplete` to let the framework know that the test completed, then test the results as you normally would using Assert. 
+When you need to test some asynchronous method, e.g., a call to a web page, you can tell your test to "pause" using `AsyncAwait(maxSeconds)`. Intercept the conclusion of the method and call `AsyncComplete` to let the framework know that the test finished, then test the results as you normally would using Assert. 
 
 If the method does not return within the specified number of seconds, the test is considered a failure.
 
-Note that the method that handles the method's return is outside the framework so any raised Exceptions must be handled or your test app will crash.
+Note that the method that handles the method's return is outside the framework so any raised Exceptions must be handled or your test app will crash. Remember to clean up any calls to `AddHandler` with `RemoveHandler`.
