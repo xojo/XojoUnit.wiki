@@ -60,4 +60,5 @@ Assert.AreEqual("result", spy.MyPrivateMethod(param1, param2).StringValue)
 
 1. The given method or property name must match or you will get an InvalidArgumentException at runtime.
 1. All parameters to a method must be given, even optional ones.
-1. All parameter types must match 
+1. All parameter types must match.
+1. If your method uses `ParamArray`, that parameter must be given as an array of the right type.
