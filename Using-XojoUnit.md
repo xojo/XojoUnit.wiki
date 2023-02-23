@@ -26,3 +26,38 @@ When you need to test some asynchronous method, e.g., a call to a web page, you 
 If the method does not return within the specified number of seconds, the test is considered a failure.
 
 Note that the method that handles the method's return is outside the framework so any raised Exceptions must be handled or your test app will crash. Remember to clean up any calls to `AddHandler` with `RemoveHandler`.
+
+### Testing Private Methods, Functions, and Properties
+
+There are a few techniques to test private methods, functions, and properties.
+
+#### Modules
+
+Within a module, create a class that exposes the methods and properties, then use that to test.
+
+#### Classes
+
+1. Create an Interface that links to private methods.
+1. Create a UnitTest subclass of your class with Test methods that expose private methods and properties.
+1. Use the `ObjectSpy` class.
+
+### ObjectSpy
+
+Introduced in XojoUnit 6.8, `ObjectSpy` is a class that will let you access any methods or properties of another class, even private ones.
+
+To use it, create an instance of the class you want to test, then create an instance of `ObjectSpy` with that test object. You can then call the methods and properties of your class through the `ObjectSpy` instance directly.
+
+Example:
+
+```
+Var testObject As New MyClass
+Var spy As New ObjectSpy(testObject)
+
+Assert.AreEqual("result", spy.MyPrivateMethod(param1, param2).StringValue)
+```
+
+`ObjectSpy` uses Xojo's `Operator_Lookup` feature to match the given method or function name so there are limitations:
+
+1. The given method or property name must match or you will get an InvalidArgumentException at runtime.
+1. All parameters to a method must be given, even optional ones.
+1. All parameter types must match 
