@@ -56,7 +56,7 @@ Var spy As New ObjectSpy(testObject)
 Assert.AreEqual("result", spy.MyPrivateMethod(param1, param2).StringValue)
 ```
 
-`ObjectSpy` uses Xojo's `Operator_Lookup` feature to match the given method or function name so there are limitations:
+`ObjectSpy` uses Xojo's `Operator_Lookup` feature to match the given method or property name so there are limitations:
 
 1. The given method or property name must match or you will get an InvalidArgumentException at runtime.
 1. All parameters to a method must be given, even optional ones.
